@@ -1,0 +1,38 @@
+p {
+    color: #333;
+    font-size: 16px;
+}
+
+#header {
+    color: darkblue;
+    text-align: center;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+.section {
+    color: green;
+}
+
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
+
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+
+img {
+    border: 3px solid black;
+    margin-top: 10px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
